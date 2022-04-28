@@ -1,17 +1,16 @@
 Smart Solutions for MRO Supply Chain  
-OptimizationMRO is the smart solution destination for MRO, powered by Enventure. As a business, we’re focused on simplifying inventory optimization, driving master data excellence, and energizing assets management.
+[optimizemro](https://www.optimizemro.com/) is the smart solution destination for MRO, powered by Enventure. As a business, we’re focused on simplifying inventory optimization, driving master data excellence, and energizing assets management.
 To manage their inventory and plant operations, organizations invest billions of dollars into EAM, ERP, and CMMS systems. Unfortunately, there is little quality data available to inform supply chain decisions. Through our expertise in MRO data management, we help these organizations achieve the greatest ROI.
 In addition to being comprehensive, our solutions are also modular - and are tailored to industry requirements, in order to improve spend analytics, reduce MRO overheads and improve plant reliability.
 
-Our strengths
-•	Multi-industry talent pool experienced in Mining, Manufacturing, Oil & Gas, Food & Beverages and Pharmaceuticals, to name a few
+[Our Strengths](https://www.optimizemro.com/)•	Multi-industry talent pool experienced in Mining, Manufacturing, Oil & Gas, Food & Beverages and Pharmaceuticals, to name a few
 •	ISO 8000 certified master data specialists
 •	Dedicated multilingual supplier engagement team covering 15+ languages worldwide
 •	Millions of MRO parts processed over the last 20 years
 •	Strong technology platform for data production
 •	Combination of tools, people and process for optimal results
 •	Over 200 happy clients across the globe
-Our services
+[Our services](https://www.optimizemro.com/supply-chain-optimization/)
 Supply chain optimization: Our experience with more than 500 supply chain-related projects we have completed globally, across industries, shows that process industries consistently focus on three main areas:
 1.	Cost Reduction
 2.	Inventory Optimization

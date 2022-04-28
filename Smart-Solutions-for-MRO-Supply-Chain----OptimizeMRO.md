@@ -42,4 +42,4 @@ The majority of companies implement hierarchical asset management systems as the
 Over the past 22 years, we have developed extensive expertise in Procurement Support Services processes. Various in-house tools have also been developed to improve accuracy, efficiency, and automation throughout the process. Our success in this area is largely due to a combination of the right technology and process rigor.
 We offer MRO and indirect material procurement services, as well as direct material procurement services.
 
-
+#[ Talk to our Supply Chain Optimization Expert](https://www.optimizemro.com/)
